@@ -27,5 +27,6 @@ export function NewServerForm() {
     <input type="number" required></input>
     <label>nickname</label>
     <input type="text"></input>
+    <button type="submit" onClick={() => AddItem()}></button>
   </form>);
 }
